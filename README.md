@@ -147,6 +147,14 @@ happening using a copy of the Template.fch on the same account (your account), y
 it is with another character, you may see the cutsceen for killing the boss on that character instead of the one that killed the boss.</p>
 <p>I tested out this issue and it does not appear to happen with multiple accounts (people) using the same Template.fch, just multiple characters 
 on the same account.</p>
+
+<p>It is possible to run some dev commands that will reset his list of known items and that will reset the tutorial messages from Hugin.</p>
+<p>tutorialreset - reset the Hugin messages</p>
+<p>resetknownitems - reset the list of known items</p>
+
+<p>If you do run these devcommands, you may then need to run the dev command to enable achievements:</p>
+<p>yesiuseddevcommandsbutiwantmyachievementsanyway</p>
+
 # Video Streams/Streamers that use SuperCrypt40 as their world
 https://www.twitch.tv/loficody
 
