@@ -117,7 +117,6 @@ but there are spawns from virtually all of the biomes that can show up in any bi
 look around.</p>
 
 # Templates.7z
-<p>Note that for now this 7zip file is password protected</p>
 <p>The target audience for this file would be a veteran Valheim player who would like to start a new play-through with a character that already has some skills leveled up to 100.</p>
 <p>Inside Templates.7z, which was a folder that was compressed by 7zip, you will find Template.fch. This is a character file which has special
 characteristics and a special purpose. By using a mod called CharacterEditButton v0.9.1 by cjayride, you are able to rename the
@@ -143,6 +142,11 @@ with Hugin the Raven. As a result, this is probably not a template that a user w
 <p> - He has seen things that a new character should not normally see until much later in the game.</p>
 <p> - He is equipped with a rag tunic and a torch just like a new player would be.</p>
 
+<p>Note: the PlayerID inside the file does not get changed. One side effect of this is that if you have multiple playthoughs
+happening using a copy of the Template.fch on the same account (your account), you might kill a boss with one character and if the next time you sleep
+it is with another character, you may see the cutsceen for killing the boss on that character instead of the one that killed the boss.</p>
+<p>I tested out this issue and it does not appear to happen with multiple accounts (people) using the same Template.fch, just multiple characters 
+on the same account.</p>
 # Video Streams/Streamers that use SuperCrypt40 as their world
 https://www.twitch.tv/loficody
 
